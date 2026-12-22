@@ -17,7 +17,7 @@ Simple HTML and CSS E-commerce Wbsite
 ## Preview
 
 <p align="center">
-  <img src=".Patchwork/images/Patchwork_Screenshot.png" alt="Patchwork full website screenshot" width="850" />
+  <img src="Patchwork/images/Patchwork_Screenshot.jpeg" alt="Patchwork full website screenshot" width="850" />
 </p>
 
 ## Branding, Sketch & Color Inspiration
